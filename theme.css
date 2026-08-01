@@ -1056,7 +1056,7 @@
 		.callout[data-callout="update"], .callout[data-callout="latest"] { --callout-color: var(--callout-success); --callout-icon: lucide-bell-ring;}
 
 		/* callout customisation for mobile */
-		:is(.is-force-oled-black-mobile, .oled-black) .callout { background-color: rgba(var(--callout-color), 0.18); }
+		:is(.is-force-oled-black-mobile, .oled-black) .callout { background-color: color-mix(in srgb, var(--callout-color) 18%, transparent); }
 
 
 	/* === (Normal) Checkboxes === */
